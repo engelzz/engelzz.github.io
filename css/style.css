@@ -43,6 +43,8 @@ h2, h3 { font-weight: 800; font-stretch: 118%; letter-spacing: -0.035em; line-he
 .hero nav a { display: block; padding: 8px; text-decoration: none; }
 .hero nav a:hover { text-decoration: underline; text-underline-offset: 0.3em; }
 .brand { margin-left: -8px; font-weight: 800 !important; }
+/* The phone mark from the logo. */
+.brand::after { content: ""; display: inline-block; width: 0.3em; height: 0.58em; margin-left: 0.18em; border-radius: 0.08em; background: var(--paper); vertical-align: 0.5em; }
 .intro { margin-top: 8vh; }
 .role { font-size: clamp(26px, 2.7vw, 50px); font-weight: 700; line-height: 1.05; letter-spacing: -0.025em; }
 .reach { text-align: right; font-size: 16px; font-weight: 600; line-height: 1.4; }
